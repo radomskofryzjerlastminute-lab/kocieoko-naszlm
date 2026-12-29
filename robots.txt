@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kocieoko.naszlastminute.pl/sitemap.xml

@@ -1,5 +1,5 @@
 // Kocie oko: działanie bez internetu i odbiór „Udostępnij”. Po każdej zmianie plików podbij numer wersji.
-const CACHE = 'kocieoko-v6';
+const CACHE = 'kocieoko-v7';
 // czytnik napisów: pobierany raz (zmień numer, gdy podmienisz pliki w ocr/)
 const OCR = 'kocieoko-ocr-1';
 const PLIKI = ['./', 'index.html', 'style.css?v=6', 'mowa.js?v=6', 'stabil.js?v=6', 'czytnik.js?v=6', 'app.js?v=6', 'dodaj.js?v=6', 'manifest.webmanifest', 'ikona-192.png', 'kocie-oko.webp', 'kawa-qr.png', ...[400, 500, 600].flatMap(w => [`geist-latin-${w}-normal.woff2`, `geist-latin-ext-${w}-normal.woff2`])];

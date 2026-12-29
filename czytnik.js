@@ -3,7 +3,7 @@ const CZYTNIK=(()=>{
   let W=null,post=null,SZ=6;
   const skrypt=u=>new Promise((ok,zle)=>{const s=document.createElement('script');s.src=u;s.onload=ok;s.onerror=zle;document.head.append(s)});
   function pracownik(){
-    return W||(W=(window.Tesseract?Promise.resolve():skrypt('ocr/tesseract.min.js')).then(()=>{const b=new URL('ocr/',location.href).href;
+    return W||(W=(window.Tesseract?Promise.resolve():skrypt('tesseract.min.js')).then(()=>{const b=new URL('./',location.href).href;
       return Tesseract.createWorker('pol',1,{workerPath:b+'worker.min.js',corePath:b+'tesseract-core-simd-lstm.js',langPath:b.replace(/\/$/,''),workerBlobURL:false,logger:m=>post?.(m.status==='recognizing text'?m.progress:0)})}).catch(e=>{W=null;throw e}));
   }
   /* wyrównanie światła: dzielimy obraz przez jego mocno rozmytą kopię, więc cień nie zasłania liter */
